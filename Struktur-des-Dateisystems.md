@@ -1,4 +1,4 @@
-Das Dateisystem besteht aus dem **Superblock**, der **DMAP**, der **FAT** (File Allocation Table), dem **Root-Bereich** und dem **Datenbereich**.
+Das Dateisystem besteht aus dem **Superblock**, der **DMAP**, der **FAT** (File Allocation Table), dem **Root-Bereich** und dem **Datenbereich**.  
 
 ## Superblock
 Der [Superblock](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/Superblock) enthält generelle Dateisysteminformationen.
@@ -18,6 +18,7 @@ Diese Informationen sind der Inhalt des Structs **Superblock** in **structs-myfs
  rootSize; // Die Anzahl der Root-Blöcke (Ein Block pro Metadaten)
  dataSize; //  Die Anzahl der Datenblöcke
 ```
+
 ## DMAP
 Die [DMAP](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/DMAP) beschreibt den Status der Datenblöcke, nämlich ob diese leer sind oder einen Inhalt haben.  
 Die Größe der DMAP beträgt 16 Blöcke (Block 1-16).  
@@ -31,3 +32,10 @@ Es existieren folgende Funktionen:
 * ``bool isAdressFull(u_int16_t blockNo);``  
 
 * ``int findFreeBlockDMAP(uint32_t* freeBlock);``  
+
+## FAT  
+[File-Allocation-Table (FAT)](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/FAT)
+## Root  
+[Root](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/Root)
+## Daten  
+[Datenbereich](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/Daten)

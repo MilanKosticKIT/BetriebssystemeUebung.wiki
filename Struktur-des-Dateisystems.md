@@ -1,4 +1,3 @@
-# Struktur des Dateisystems
 Das Dateisystem besteht aus dem **Superblock**, der **DMAP**, der **FAT** (File Allocation Table), dem **Root-Bereich** und dem **Datenbereich**.
 
 ***

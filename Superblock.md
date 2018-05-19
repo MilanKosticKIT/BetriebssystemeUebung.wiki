@@ -1,5 +1,5 @@
 Der Superblock enthält generelle Informationen zum Dateisystem.  
-Diese Informationen sind der Inhalt des Structs `Superblock` in [structs-myfs.h]():
+Diese Informationen sind der Inhalt des Structs `Superblock` in *structs-myfs.h*:
 ```
 struct SuperBlock {
     fileSystemSize; // Die Größe des gesamten Dateisystems

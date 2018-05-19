@@ -38,4 +38,4 @@ Es existieren folgende Funktionen:
 ## Root  
 [Root](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/Root)
 ## Daten  
-[Datenbereich](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/Daten)
+[Datenbereich](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/Datenbereich)

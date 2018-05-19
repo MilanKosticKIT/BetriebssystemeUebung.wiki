@@ -4,7 +4,7 @@ Das Dateisystem besteht aus dem **Superblock**, der **DMAP**, der **FAT** (File 
 Der Superblock enthält generelle Dateisysteminformationen.
 Diese Informationen sind der Inhalt des Structs **Superblock** in **structs-myfs.h**:
 ```
- fileSystemSize; // Die gesamte Größe des Dateisystems (Daten und Metadaten)
+ fileSystemSize; // Die Größe des gesamten Dateisystems
  emptySpaceSize; // Der aktuelle freie Speicherplatz in Blöcken
  maximumStorageSize; // Der maximale Speicherplatz in Blöcken
 

@@ -1,0 +1,1 @@
+Der Datenbereich enthält die einzelnen Datenblöcke einer Datei.

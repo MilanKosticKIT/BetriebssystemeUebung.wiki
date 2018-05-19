@@ -1,0 +1,1 @@
+Die File-Allocation-Table enthält die Speicheradressen der Datenblöcke einer Datei.

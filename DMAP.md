@@ -1,0 +1,1 @@
+Die DMAP beschreibt den Status der Datenblöcke, nämlich ob diese leer sind oder einen Inhalt haben.

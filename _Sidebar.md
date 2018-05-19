@@ -5,3 +5,4 @@
   * [DMAP](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/DMAP)
   * [FAT](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/FAT)
   * [Root](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/Root)
+  * [Daten](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/Datenbereich)

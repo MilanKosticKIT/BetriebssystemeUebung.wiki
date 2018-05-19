@@ -1,0 +1,1 @@
+Der Superblock enthält generelle Informationen zum Dateisystem.

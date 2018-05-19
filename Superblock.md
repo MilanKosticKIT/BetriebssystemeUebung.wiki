@@ -1,8 +1,8 @@
-Der Superblock enthält generelle Informationen zum Dateisystem. Diese Informationen sind der Inhalt des Structs **Superblock** in **structs-myfs.h**:
-
+Der Superblock enthält generelle Informationen zum Dateisystem.  
+Diese Informationen sind der Inhalt des Structs `Superblock` in [structs-myfs.h]():
 ```
-struct SuperBlock{
-    fileSystemSize; // Die gesamte Größe des Dateisystems (Daten und Metadaten) in Blöcken
+struct SuperBlock {
+    fileSystemSize; // Die Größe des gesamten Dateisystems
     emptySpaceSize; // Der aktuelle freie Speicherplatz in Blöcken
     maximumStorageSize; // Der maximale Speicherplatz in Blöcken
 
@@ -17,3 +17,4 @@ struct SuperBlock{
     dataSize; //  Die Anzahl der Datenblöcke
 };
 ```
+Alle Größen sind hier in Blöcken angegeben. Die (Standard-)Größe eines Blocks beträgt 512 Byte.

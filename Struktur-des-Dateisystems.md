@@ -1,5 +1,5 @@
 Das Dateisystem besteht aus dem **Superblock**, der **DMAP**, der **FAT** (File Allocation Table), dem **Root-Bereich** und dem **Datenbereich**.  
-![Daten zur Struktur des Dateisystems](https://github.com/MilanKosticKIT/BetriebssystemeUebung/blob/master/bilder/Datenstrukturen Daten.png)
+![Daten zur Struktur des Dateisystems](https://github.com/MilanKosticKIT/BetriebssystemeUebung/blob/master/bilder/Datenstrukturen%20Daten.png)
 ## Superblock
 Der [Superblock](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/Superblock) enthält generelle Dateisysteminformationen.
 Diese Informationen sind der Inhalt des Structs **Superblock** in **structs-myfs.h**:

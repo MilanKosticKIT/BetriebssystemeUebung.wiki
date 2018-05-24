@@ -2,7 +2,7 @@ Die DMAP beschreibt den Status der Datenblöcke, nämlich ob diese leer sind ode
 Die Größe der DMAP beträgt 16 Blöcke (Block 1-16).  
 Für jede Adresse bzw. Datenblock gibt es einen Eintrag in der DMAP und zwar 0, wenn der Block leer ist und 1 wenn der Block beschrieben wurde.
 
-Es existieren folgende Funktionen:  
+#### Methoden:
 * ``void setPointInDMAP(u_int16_t setAddress);``  
 Speichert einen Block als beschrieben.
 

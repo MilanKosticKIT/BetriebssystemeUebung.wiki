@@ -1,0 +1,1 @@
+Zum Erstellen des read-only Dateisystems muss zuerst die [Containerdatei erstellt](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/Containerdatei-erstellen) und dann die [Dateien kopiert](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/Dateien-kopieren) werden.

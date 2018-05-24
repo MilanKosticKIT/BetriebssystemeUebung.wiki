@@ -36,7 +36,6 @@ Es existieren folgende Funktionen:
 * ``int findFreeBlockDMAP(uint32_t* freeBlock);``  
 
 * ``void writeDMAP();``  
-DMAP auf die Festplatte schreiben.  
 
 ## FAT  
 [File-Allocation-Table (FAT)](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/FAT)

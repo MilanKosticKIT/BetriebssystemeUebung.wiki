@@ -1,5 +1,7 @@
 Das Dateisystem besteht aus dem **Superblock**, der **DMAP**, der **FAT** (File Allocation Table), dem **Root-Bereich** und dem **Datenbereich**.  
-![Daten zur Struktur des Dateisystems](https://github.com/MilanKosticKIT/BetriebssystemeUebung/blob/master/bilder/Datenstrukturen%20Daten.png)
+![Daten zur Struktur des Dateisystems](https://github.com/MilanKosticKIT/BetriebssystemeUebung/blob/master/bilder/Datenstrukturen%20Daten.png)  
+Hierbei sind alle Dateisystemorganisationsstrukturen im Arbeitsspeicher realisiert. Somit muss es Methoden geben, die diese Strukturen persistieren.  
+
 ## Superblock
 Der [Superblock](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/Superblock) enthält generelle Dateisysteminformationen.
 Diese Informationen sind der Inhalt des Structs **Superblock** in **structs-myfs.h**:
@@ -32,6 +34,9 @@ Es existieren folgende Funktionen:
 * ``bool isAdressFull(u_int16_t blockNo);``  
 
 * ``int findFreeBlockDMAP(uint32_t* freeBlock);``  
+
+* ``void writeDMAP();``  
+DMAP auf die Festplatte schreiben.  
 
 ## FAT  
 [File-Allocation-Table (FAT)](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/FAT)

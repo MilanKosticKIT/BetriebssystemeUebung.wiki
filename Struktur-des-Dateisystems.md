@@ -37,6 +37,8 @@ Es existieren folgende Funktionen:
 
 * ``void writeDMAP();``  
 
+* ``void readDMAP(char** dmap);``  
+
 ## FAT  
 [File-Allocation-Table (FAT)](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/FAT)
 ## Root  

@@ -10,4 +10,4 @@ Welcome to the BetriebssystemeUebung wiki!
   * [FAT](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/FAT)
   * [Root](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/Root)
   * [Daten](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/Datenbereich)
-* ### [Ablaufdiagramm](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/Dateien-hinzufügen)
+* ### [Dateien kopieren](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki/Dateien-kopieren) (zum Erstellen des read-only Dateisystems)

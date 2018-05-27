@@ -20,6 +20,6 @@ Setzt einen Block als leer.
 Gibt zurück, ob eine Adresse schon beschrieben wurde.  
 ``true`` wenn beschrieben, ``false`` wenn leer.
 
-* ``int findFreeBlockDMAP(uint32_t* freeBlock);``  
+* ``int getFreeBlock(uint32_t* freeBlock);``  
 Speichert die erste freie Adresse in ``freeBlock``.  
 Gibt >= 0 zurück, wenn erfolgreich, -1 bei einem Fehler.

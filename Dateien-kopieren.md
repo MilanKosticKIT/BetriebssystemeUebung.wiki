@@ -6,7 +6,7 @@ Um Dateien in das Dateisystem zu kopieren ist folgender Ablauf nötig:
 ## Methoden
 * ``void getStats(char* path, fileStats* fs);`` (--> blockCount?)  
 Liest die Metadaten aus einer Datei mit dem Pfad ``path`` und speichert diese in dem struct ``fileStats fs``  
-* ``bool isFreeSpace()``  
+* ``bool isFreeSpace(uint64_t blockCount)``  
 Gibt zurück, ob genug Speicherplatz im Dateisystem vorhanden ist, um die neue Datei zu speichern.  
 * ``void readNextBlock(char* path, char* block)``  
 Liest von der Eingabedatei die nächsten Bytes aus, die in einen Block passen.

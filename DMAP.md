@@ -13,7 +13,7 @@ Speichert die DMAP auf der Festplatte.
 * ``void setPointInDMAP(u_int16_t setAddress);``  
 Speichert einen Block als beschrieben.
 
-* ``void clearPointInDMAP(u_int16_t setAddress);``  
+* ``void clearPointInDMAP(u_int16_t clearAddress);``  
 Setzt einen Block als leer.
 
 * ``bool isAdressFull(u_int16_t blockNo);``  

@@ -1,5 +1,6 @@
 Welcome to the BetriebssystemeUebung wiki!
-
+***
+## Wiki (sehr) veraltet!
 ***
 
 * ## [Home](https://github.com/MilanKosticKIT/BetriebssystemeUebung/wiki)
